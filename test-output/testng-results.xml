@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-06T18:41:49 IST" name="Default suite" finished-at="2026-05-06T18:41:58 IST" duration-ms="9367">
+    <groups>
+    </groups>
+    <test started-at="2026-05-06T18:41:49 IST" name="Default test" finished-at="2026-05-06T18:41:58 IST" duration-ms="9367">
+      <class name="API.test.APICheckUsingRoutesProp">
+        <test-method is-config="true" signature="setUpData()[pri:0, instance:API.test.APICheckUsingRoutesProp@45c7e403]" started-at="2026-05-06T18:41:49 IST" name="setUpData" finished-at="2026-05-06T18:41:49 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpData -->
+        <test-method signature="TestUpdateUser()[pri:0, instance:API.test.APICheckUsingRoutesProp@45c7e403]" started-at="2026-05-06T18:41:49 IST" name="TestUpdateUser" finished-at="2026-05-06T18:41:54 IST" duration-ms="4775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestUpdateUser -->
+        <test-method signature="deleteByUserName()[pri:0, instance:API.test.APICheckUsingRoutesProp@45c7e403]" started-at="2026-05-06T18:41:54 IST" name="deleteByUserName" finished-at="2026-05-06T18:41:55 IST" duration-ms="1434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteByUserName -->
+        <test-method signature="TestPostUser()[pri:1, instance:API.test.APICheckUsingRoutesProp@45c7e403]" started-at="2026-05-06T18:41:55 IST" name="TestPostUser" finished-at="2026-05-06T18:41:57 IST" duration-ms="1475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestPostUser -->
+        <test-method signature="TestGetUserByName()[pri:2, instance:API.test.APICheckUsingRoutesProp@45c7e403]" started-at="2026-05-06T18:41:57 IST" name="TestGetUserByName" finished-at="2026-05-06T18:41:58 IST" duration-ms="1449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestGetUserByName -->
+      </class> <!-- API.test.APICheckUsingRoutesProp -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
